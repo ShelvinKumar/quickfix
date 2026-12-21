@@ -12,6 +12,7 @@ This repository is the **update channel**. It holds no source code, only release
 | `QuickFix.ps1` | Windows app (PowerShell 5.1, GUI + command line) |
 | `QuickFix-mac.command` | macOS app (bash) |
 | `approved-software.json` | Approved software list (only installed if a USB doesn't already have one) |
+| `QuickFix-USB.zip` | Ready-to-use USB folder, including `QuickFix.exe`: unzip it to the top level of a new USB. Not used by automatic updates (from v3.7.1) |
 
 ## How updates work
 
